@@ -1,5 +1,5 @@
 {
-    "name": "gqlog",
+    "name": "gqcolorlog",
     "version": "1.0.0",
     "description": "A colored logging framework.",
     "main": "app.js",
